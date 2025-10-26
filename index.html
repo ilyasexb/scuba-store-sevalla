@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scuba Store Toledo</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <!-- PayPal SDK -->
+  <script src="https://www.paypal.com/sdk/js?client-id=YOUR_PAYPAL_CLIENT_ID&currency=EUR"></script>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="logo">Scuba Store Toledo</div>
+    <ul>
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#tienda">Tienda</a></li>
+      <li><a href="#sobre-nosotros">Sobre Nosotros</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+  <section id="inicio" class="hero">
+    <div class="hero-text">
+      <h1>Bienvenido a Scuba Store Toledo</h1>
+      <p>Todo el equipo de buceo que necesitas</p>
+      <a href="#tienda" class="btn">Ver Productos</a>
+    </div>
+  </section>
+
+  <!-- Tienda -->
+  <section id="tienda" class="products">
+    <h2>Nuestros Productos</h2>
+    <div class="product-grid">
+
+      <div class="product">
+        <img src="images/wetsuit.jpg" alt="Wetsuit">
+        <h3>Traje de Neopreno</h3>
+        <p>Precio: €120</p>
+        <div class="paypal-button" data-name="Traje de Neopreno" data-price="120"></div>
+      </div>
+
+      <div class="product">
+        <img src="images/mask.jpg" alt="Mask">
+        <h3>Máscara de Buceo</h3>
+        <p>Precio: €35</p>
+        <div class="paypal-button" data-name="Máscara de Buceo" data-price="35"></div>
+      </div>
+
+      <div class="product">
+        <img src="images/fins.jpg" alt="Fins">
+        <h3>Aletas de Buceo</h3>
+        <p>Precio: €50</p>
+        <div class="paypal-button" data-name="Aletas de Buceo" data-price="50"></div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Sobre Nosotros -->
+  <section id="sobre-nosotros">
+    <h2>Sobre Nosotros</h2>
+    <p>Scuba Store Toledo es tu tienda de confianza para todo equipo de buceo, con productos de alta calidad y atención profesional.</p>
+  </section>
+
+  <!-- Contacto -->
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <form id="contactForm">
+      <input type="text" placeholder="Nombre" required>
+      <input type="email" placeholder="Correo electrónico" required>
+      <textarea placeholder="Mensaje" required></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Scuba Store Toledo</p>
+    <p>Dirección: Plaza de la Retama, 4, 45002 Toledo, España</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+ 
